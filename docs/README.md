@@ -162,3 +162,7 @@ Notes and lab preparatory materials for CMPUT 350 Fall 2026
 #### Prep
 
 - [Prep problems](lab/12/prep)
+
+#### Exercise
+
+- [Exercise problems](lab/12/exercise)
